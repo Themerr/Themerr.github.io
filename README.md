@@ -13,15 +13,16 @@
 </div>
 
 The organization website serves the Themerr product page at <https://themerr.lizardbyte.dev/>.
-GitHub Pages publishes the `master` branch from the repository root. Keep `CNAME` and `.nojekyll` in that root.
+The Jackal workflow builds the site with Jekyll and deploys `master` using GitHub Pages. Keep `CNAME` at the repository root.
 
 ThemerrDB is published independently from <https://github.com/Themerr/ThemerrDB> and inherits this site's domain at
 <https://themerr.lizardbyte.dev/ThemerrDB/>. Its repository's Pages custom-domain setting stays empty.
 
 ## Local preview
 
-Run `python -m http.server 8000` from the repository root and open <http://localhost:8000/>.
-The site uses plain HTML, CSS, and JavaScript with a light/dark theme switcher. It has no build step.
+Install Ruby 4.0 and run `bundle install` from the repository root. Run `bundle exec jekyll serve` and open
+<http://localhost:4000/>. On pull requests, the Jackal workflow posts a Docker command that serves the exact rendered
+CI artifact, with no Ruby setup required for review.
 
 ## Assets
 

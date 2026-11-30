@@ -1,0 +1,20 @@
+---
+title: Themerr
+url: https://themerr.lizardbyte.dev
+theme: jekyll-theme-jackal
+
+jackal:
+  copyright: LizardByte
+  umbrella:
+    name: LizardByte
+    url: https://app.lizardbyte.dev/
+    logo: /assets/lizardbyte.svg
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - package.json
+  - package-lock.json
+  - tests
