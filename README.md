@@ -30,3 +30,9 @@ The site uses plain HTML, CSS, and JavaScript with a light/dark theme switcher. 
 - The LizardByte wordmark comes from [LizardByte's branding directory](https://github.com/LizardByte/.github/tree/master/branding/logos).
   The logo was created by GitHub user [BenDev9](https://github.com/BenDev9).
 - [Manrope](assets/fonts/manrope.woff2) is distributed under the [SIL Open Font License](assets/fonts/OFL-Manrope.txt).
+
+## License
+
+LizardByte LLC's original material is available under the
+[LizardByte Source-Available License 1.0](LICENSE). Separate license and
+attribution notices in the Assets section govern the files they identify.
