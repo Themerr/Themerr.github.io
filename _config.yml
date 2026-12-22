@@ -5,6 +5,48 @@ theme: jekyll-theme-jackal
 
 jackal:
   copyright: LizardByte
+  product:
+    palette: coral
+    social: []
+    name: Themerr
+    brand_styles: /assets/themerr-brand.css
+    default_theme: dark
+    icon_style: glyph
+    density: compact
+    container: narrow
+    url: /
+    logo: /assets/themerr-icon.png
+    icon: /assets/themerr-icon.png
+    nav:
+      - label: "Features"
+        url: "/#features"
+      - label: "How it works"
+        url: "/#how-it-works"
+      - label: "ThemerrDB"
+        url: "https://themerr.lizardbyte.dev/ThemerrDB/"
+    action:
+      label: "Get Themerr"
+      url: "/#get-themerr"
+    footer:
+      tagline: Theme music for Plex and Jellyfin.
+      action:
+        label: "View on GitHub"
+        url: "https://github.com/Themerr/Themerr"
+      links:
+        - label: "Explore projects"
+          url: "/"
+          scope: umbrella
+        - label: "Get support"
+          url: "/support/"
+          scope: umbrella
+        - label: "Privacy"
+          url: "/privacy/"
+          scope: umbrella
+        - label: "Terms"
+          url: "/terms/"
+          scope: umbrella
+        - label: "Website source"
+          url: "https://github.com/Themerr/Themerr.github.io"
   umbrella:
     name: LizardByte
     url: https://app.lizardbyte.dev/

@@ -5,47 +5,6 @@ description: >-
   Give your Plex or Jellyfin library a soundtrack. Themerr adds theme music to movies, TV shows,
   and collections using the community-powered ThemerrDB.
 permalink: /
-product:
-  social: []
-  name: Themerr
-  brand_styles: /assets/themerr-brand.css
-  default_theme: dark
-  icon_style: glyph
-  density: compact
-  container: narrow
-  url: /
-  logo: /assets/themerr-icon.png
-  icon: /assets/themerr-icon.png
-  nav:
-    - label: "Features"
-      url: "#features"
-    - label: "How it works"
-      url: "#how-it-works"
-    - label: "ThemerrDB"
-      url: "https://themerr.lizardbyte.dev/ThemerrDB/"
-  action:
-    label: "Get Themerr"
-    url: "#get-themerr"
-  footer:
-    tagline: Theme music for Plex and Jellyfin.
-    action:
-      label: "View on GitHub"
-      url: "https://github.com/Themerr/Themerr"
-    links:
-      - label: "Explore projects"
-        url: "/"
-        scope: umbrella
-      - label: "Get support"
-        url: "/support/"
-        scope: umbrella
-      - label: "Privacy"
-        url: "/privacy/"
-        scope: umbrella
-      - label: "Terms"
-        url: "/terms/"
-        scope: umbrella
-      - label: "Website source"
-        url: "https://github.com/Themerr/Themerr.github.io"
 hero:
   layout: centered
   eyebrow: Theme music for your media server
@@ -88,14 +47,7 @@ hero:
     <p class="eyebrow">From setup to soundtrack</p>
     <h2 id="workflow-title">How Themerr works</h2>
   </div>
-  <ol class="steps">
-    <li><span class="step-number" aria-hidden="true">01</span><h3>Connect your server</h3>
-      <p>Run Themerr alongside Plex or Jellyfin and choose the libraries you want to give theme music.</p></li>
-    <li><span class="step-number" aria-hidden="true">02</span><h3>Find a theme</h3>
-      <p>Themerr matches titles against the community-maintained ThemerrDB. Explore matches and preview themes in the app.</p></li>
-    <li><span class="step-number" aria-hidden="true">03</span><h3>Keep it in sync</h3>
-      <p>Respond to Plex library updates or schedule scans to add theme music to your growing collection.</p></li>
-  </ol>
+  {% include jackal/steps.html items=site.data.setup_steps %}
 </section>
 
 <section class="shell getting-started" id="get-themerr" aria-labelledby="get-title">
