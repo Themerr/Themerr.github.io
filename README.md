@@ -22,8 +22,9 @@ ThemerrDB is published independently from <https://github.com/Themerr/ThemerrDB>
 
 Use the [Jackal build instructions](https://github.com/LizardByte/jackal/blob/master/docs/build-and-preview.md)
 to build from source with the shared bundle.
-On pull requests, the Jackal workflow posts a Docker command that serves the exact rendered
-CI artifact, with no Ruby setup required for review.
+Run `node --test tests/site.test.mjs` against the local `_site` output or set `SITE_DIR` to a preview directory.
+On pull requests, the workflow checks the rendered links and branding. The build summary includes
+a Docker command to serve the same artifact without installing Ruby.
 
 ## Assets
 
